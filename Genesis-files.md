@@ -21,13 +21,13 @@ It is possible to load custom genesis allocation in pyethapp. There are two opti
 1. Create custom `config.yaml` and use option `-C` / `--Config`. It is recommended to change data directory (`-d` / `--data-dir`) as well using non-standard genesis.
 
 ```console
-    $ pyethapp -C ~/.config/pyethapp2/ -d ~/.config/pyethapp2/ run 
+$ pyethapp -C ~/.config/pyethapp2/ -d ~/.config/pyethapp2/ run 
 ```
 
-2. Use configuration option
+2. Use configuration option `-c` and pass genesis as json string using `eth.genesis` option.
 
 ```console
-    $ pyethapp -c eth.block='{' -d ~/.config/pyethapp2/ run 
+$ pyethapp -d ~/.config/pyethapp2/ -c eth.genesis='{"nonce":"0x0000000000000042","difficulty":"0x400000000","mixhash":"0x0000000000000000000000000000000000000000000000000000000000000000","coinbase":"0x0000000000000000000000000000000000000000","timestamp":"0x00","parentHash":"0x0000000000000000000000000000000000000000000000000000000000000000","extraData":"0x11bbe8db4e347b4e8c937c1c8370e4b5ed33adb3db69cbdb7a38e1e50b1b82fa","gasLimit":"0x1388","alloc":{}}' run
 ```
 
 NOTE: Refer [Configuring)(https://github.com/ethereum/pyethapp/wiki/Configuring-and-Logging) for more details on custom configuration. 
