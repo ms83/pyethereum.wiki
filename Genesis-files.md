@@ -31,7 +31,7 @@ There are two options to load custom genesis:
     ```console
     eth:
       genesis: {
-          "nonce": "0x0000000000000042DUPA",
+          "nonce": "0x0000000000000042",
           "difficulty": "0x400000000",
           "mixhash": "0x0000000000000000000000000000000000000000000000000000000000000000",
           "coinbase": "0x0000000000000000000000000000000000000000",
