@@ -19,7 +19,7 @@ It is possible to load custom genesis allocation in pyethapp. To do that you hav
 
 There are two options to load custom genesis:
 
-1. Create custom `config.yaml` and use option `-C` / `--Config` to pass directory containing this file. It is recommended to change data directory (`-d` / `--data-dir`) as well using non-standard config.
+1. Create custom `config.yaml` and use option `-C` / `--Config` to pass a directory that contains your `config.yaml`. It is recommended to change data directory (`-d` / `--data-dir`) as well using non-standard config.
 
     ```console
     $ pyethapp -C ~/.config/pyethapp2/ -d ~/.config/pyethapp2/ run 
