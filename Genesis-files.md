@@ -29,9 +29,6 @@ There are two options to load custom genesis:
     Your `config.yaml` with custom genesis might look like
 
     ```console
-    accounts:
-      privkeys_hex: [482580fe05668c54ed16708d17481cf6546be6faca24d4b80919a6ef5ed95c92]
-    node: {privkey_hex: 7c4a6bc6367dd0cfe27848a1da86ac4f0c5f947f4eefb857ed58728147778d89}
     eth:
       genesis: {
           "nonce": "0x0000000000000042DUPA",
