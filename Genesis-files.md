@@ -18,12 +18,19 @@ Default pyethapp configuration is located in `~/.config/pyethapp/`
 
 It is possible to load custom genesis allocation in pyethapp. There are two options to do that:
 
-1. Create custom config.yaml and use option `-C`/`--Config`. It is recommended to change data directory (`-d` / --data-dir) as well using non-standard genesis.
+1. Create custom `config.yaml` and use option `-C` / `--Config`. It is recommended to change data directory (`-d` / `--data-dir`) as well using non-standard genesis.
 
-    $ python pyethapp/app.py -C ~/.config/pyethapp2/ -d ~/.config/pyethapp2/ run 
+```console
+    $ pyethapp -C ~/.config/pyethapp2/ -d ~/.config/pyethapp2/ run 
+```
 
 2. Use configuration option
 
+```console
+    $ pyethapp -c eth.block='{' -d ~/.config/pyethapp2/ run 
+```
+
+NOTE: Refer [Configuring)(https://github.com/ethereum/pyethapp/wiki/Configuring-and-Logging) for more details on custom configuration. 
 
 You can load custom genesis allocation in pyethapp using the configuration. To do that you can specify `-C` to load custom configuration instead of default one located in `~/.config/pyethapp/config.yaml`. It is recommended to use different data-dir (set `-d`) when using custom configuration instead of default one `~/.config/pyethapp/`
 
