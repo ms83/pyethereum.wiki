@@ -17,7 +17,15 @@ It is possible to load custom genesis allocation in pyethapp. To do that you hav
     INFO:config     loading config path=/home/marcin/.config/pyethapp
 
 
-There are three options to load custom config file. In the first and second approach you have to prepare custom config file that contain genesis. It might look like:
+There are two options to load custom genesis:
+
+1. Create custom config.file, e.g. `myconfig.yaml` and use `-C` / `--Config`:
+
+    ```console
+    $ pyethapp -C ~/.config/pyethapp/myconfig.yaml run 
+    ```
+ 
+    `myconfig.yaml` might look like:
 
     ```console
     accounts:
@@ -44,22 +52,7 @@ There are three options to load custom config file. In the first and second appr
       }
     ```
 
-
-1. To load custom config file use `-C` / `--Config`:
-   ```console
-    $ pyethapp -C ~/.config/pyethapp/myconfig.yaml run 
-    ```
-
-2. You can also pass directory with your custom config file using option `-C` / `--Config`. It is recommended to change data directory (`-d` / `--data-dir`) as well using non-standard config.
-
-    ```console
-    $ pyethapp -C ~/.config/pyethapp2/ -d ~/.config/pyethapp2/ run 
-    ```
-
-
-
-
-3. Use configuration option `-c` and pass genesis as a json string using `eth.genesis` option.
+2. Use configuration option `-c` and pass genesis as a json string using `eth.genesis` variable.
 
 ```console
 $ pyethapp -d ~/.config/pyethapp2/ -c eth.genesis='{"nonce":"0x0000000000000042","difficulty":"0x400000000","mixhash":"0x0000000000000000000000000000000000000000000000000000000000000000","coinbase":"0x0000000000000000000000000000000000000000","timestamp":"0x00","parentHash":"0x0000000000000000000000000000000000000000000000000000000000000000","extraData":"0x11bbe8db4e347b4e8c937c1c8370e4b5ed33adb3db69cbdb7a38e1e50b1b82fa","gasLimit":"0x1388","alloc":{"3282791d6fd713f1e94f4bfd565eaa78b3a0599d":{"balance":"1337000000000000000000"},"17961d633bcf20a7b029a7d94b7df4da2ec5427f":{"balance":"229427000000000000000"}}}' run
