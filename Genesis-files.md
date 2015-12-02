@@ -59,7 +59,7 @@ $ pyethapp -c eth.genesis='{"nonce":"0x0000000000000042","difficulty":"0x4000000
 
 ```
 
-NOTE: Refer [Configuring](https://github.com/ethereum/pyethapp/wiki/Configuring-and-Logging) for more details on custom configuration. 
+NOTE: Refer [Configuring](/ethereum/pyethapp/wiki/Configuring-and-Logging) for more details on custom configuration. 
 
-
+You might also find [test_app.py](/ethereum/pyethapp/blob/develop/pyethapp/tests/test_app.py) helpful to see how custom config can be passed to the app.
 
